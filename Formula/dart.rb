@@ -6,23 +6,23 @@ class Dart < Formula
   homepage "https://dart.dev"
 
   head do
-    version "3.15.0-190.0.dev" # dev
+    version "3.15.0-196.0.dev" # dev
     if OS.mac? && Hardware::CPU.intel?
-      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-190.0.dev/sdk/dartsdk-macos-x64-release.zip"
-      sha256 "007cdfd6338d38d238f224dcf45cc096b2248a8a71f72e0c6bb48e2a69f4a2ae"
+      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-196.0.dev/sdk/dartsdk-macos-x64-release.zip"
+      sha256 "80115ce6652e9a313579ecd0d3a210ca8b6a3192055dc094bdd06d5cb1cfb9ef"
     elsif OS.mac? && Hardware::CPU.arm?
-      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-190.0.dev/sdk/dartsdk-macos-arm64-release.zip"
-      sha256 "f75a479bd6f0e4227e33e72834d3f1c73d660d64a4587eab76cfe7b730ceb51a"
+      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-196.0.dev/sdk/dartsdk-macos-arm64-release.zip"
+      sha256 "14c9aff6a74aedf114f0d0873aebed036d42e804e3bad76617d419785b043487"
     elsif OS.linux? && Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-190.0.dev/sdk/dartsdk-linux-x64-release.zip"
-      sha256 "eda08d7ab98320a406b81a61e395a768255ffa14066512f9de2892cee6313045"
+      url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-196.0.dev/sdk/dartsdk-linux-x64-release.zip"
+      sha256 "5d96a4d1fd20b072197e9bdaaa2e8e32baa6b3acc56965aa8d7979335a527452"
     elsif OS.linux? && Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-190.0.dev/sdk/dartsdk-linux-arm64-release.zip"
-        sha256 "b71429d82ec25013aeb693bd42e74fd31a11abb7fd11550968e873f6211154f7"
+        url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-196.0.dev/sdk/dartsdk-linux-arm64-release.zip"
+        sha256 "4e917e41913b922d89d92ebda6685c8395267a133a495e5dcc808d0db8b64ca3"
       else
-        url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-190.0.dev/sdk/dartsdk-linux-arm-release.zip"
-        sha256 "d014c38dbd4d18dda339305225b14323b9869b317c85fabb9c1e80c20e9ce96e"
+        url "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-196.0.dev/sdk/dartsdk-linux-arm-release.zip"
+        sha256 "6991fb72b9f05a72622fb3bcbae192c775b4f8e8845f84c56ad283f3fa28b1d5"
       end
     end
   end
